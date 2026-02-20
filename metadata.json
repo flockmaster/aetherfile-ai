@@ -1,0 +1,5 @@
+{
+  "name": "AetherFile - AI 桌面归档助手",
+  "description": "一个 macOS 风格的 AI 桌面助手原型。它具有常驻的“悬浮球”，用于拖放文件整理、自动分类、摘要生成，以及基于 RAG 的问答系统，可与您的文件库进行对话。",
+  "requestFramePermissions": []
+}

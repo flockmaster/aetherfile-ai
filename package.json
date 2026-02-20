@@ -1,0 +1,24 @@
+{
+  "name": "aetherfile---ai-桌面归档助手",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "backend:dev": "cd backend && .venv/bin/python -m uvicorn app.main:app --reload --port 8788"
+  },
+  "dependencies": {
+    "lucide-react": "^0.572.0",
+    "pdfjs-dist": "3.11.174",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

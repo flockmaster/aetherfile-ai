@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "Bash(npx tsx test_tokenizer.ts)",
+      "Bash(npm run build:*)",
+      "Bash(curl -s -w \"\\\\nHTTP_STATUS:%{http_code}\" \"https://generativelanguage.googleapis.com/v1/models/embedding-001:embedContent?key=AIzaSyBDT1X20BHGJeMHqI-LcdGpV3pzhZN2mRE\" -H 'Content-Type: application/json' -d '{\"\"content\"\":{\"\"parts\"\":[{\"\"text\"\":\"\"登录失败锁定时间测试\"\"}]}}')",
+      "Bash(curl:*)",
+      "Bash(python3 -c \"\nimport sys, json\ndata = json.load\\(sys.stdin\\)\nfor m in data.get\\(''''models'''', []\\):\n    name = m.get\\(''''name'''',''''''''\\)\n    methods = m.get\\(''''supportedGenerationMethods'''', []\\)\n    if ''''embedContent'''' in methods:\n        print\\(f\"\"  {name}  →  {methods}\"\"\\)\n\")",
+      "Bash(python3 -c \"\nimport sys, json\nraw = sys.stdin.read\\(\\)\nlines = raw.strip\\(\\).split\\(''''\\\\n''''\\)\nstatus = lines[-1]\nbody = ''''\\\\n''''.join\\(lines[:-1]\\)\ndata = json.loads\\(body\\)\nif ''''embedding'''' in data:\n    vals = data[''''embedding''''][''''values'''']\n    print\\(f''''✅ 成功! 向量维度: {len\\(vals\\)}, 前5个值: {vals[:5]}''''\\)\nelse:\n    print\\(f''''❌ 失败: {body[:300]}''''\\)\nprint\\(status\\)\n\")",
+      "Bash(ollama:*)",
+      "Bash(brew install:*)",
+      "Bash(python3:*)",
+      "Bash(npx tsx:*)",
+      "Bash(xargs:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:github.com)",
+      "WebSearch",
+      "Bash(ls:*)",
+      "Bash(find:*)",
+      "Bash(node parse_pdf.mjs:*)",
+      "Bash(pip3 install:*)",
+      "Bash(tesseract:*)",
+      "Bash(source:*)",
+      "Bash(pip install:*)",
+      "Bash(.venv/bin/python:*)",
+      "Bash(lsof:*)",
+      "Bash(grep:*)",
+      "Bash(wc:*)",
+      "Bash(npm install:*)",
+      "Bash(npm ls:*)",
+      "Bash(npx vite build)",
+      "WebFetch(domain:deepwiki.com)",
+      "Bash(.venv/bin/pip install:*)"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+fastapi>=0.115
+uvicorn[standard]>=0.32
+pymupdf>=1.25
+mammoth>=1.9
+markdownify>=0.14
+python-multipart>=0.0.12
+httpx[socks]>=0.27
+sqlite-vec>=0.1.6
+lark-oapi>=1.5
